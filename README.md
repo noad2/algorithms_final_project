@@ -1,6 +1,9 @@
-#### Levenshtein Distance
+## Levenshtein Distance
+Noah Dinan, Zane Jacobi, Peter Gerrits
+---
 
 [Powerpoint](https://msoe365-my.sharepoint.com/:p:/g/personal/dinann_msoe_edu/IQAZ5G97ygJHSapp1djC95hKAW3XygW7hBBKd24Krs0UOy4?e=cxAxyy)
+
 [Visual Demo](https://phiresky.github.io/levenshtein-demo/)
 
 * [ ] Context, Background, Define problem (Noah)
